@@ -1,0 +1,23 @@
+body {
+    background-color: rgb(230, 230, 230);
+    color: rgb(30, 30, 30);
+    font-family: Courier; /* C'est ça qui donne le look "machine à écrire" */
+    padding: 20px;
+}
+
+h1 {
+    color: #008000; /* Le rouge de Boris */
+    font-family: Courier;
+}
+
+.img-circle {
+    width: 100px;
+    border-radius: 5px; /* Sur son image, ce n'est pas encore très rond */
+}
+
+/* On enlève le style du bouton pour qu'il ressemble à un simple lien rouge */
+.btn-blue {
+    color: #ADD8E6;
+    text-decoration: none;
+    font-weight: bold;
+}
